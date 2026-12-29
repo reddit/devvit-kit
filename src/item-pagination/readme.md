@@ -16,9 +16,9 @@ Add the line `import { usePagination } from '@devvit/kit';` in the beginning of 
 
 ### Step 3: Use pagination in your app
 
-If you have a long list of items but a limited space to display them, `usePagination` comes to play!
+If you have a long list of items but a limited space to display them, `usePagination` comes into play!
 
-`usePagination` function expects following params
+`usePagination` function expects the following params
 
 - `context` - Devvit.Context
 - `items` - Array of any kind of serializable data
@@ -30,7 +30,7 @@ The returned object has the following data:
 - `currentPage`: `number` - index of the current page (starts with 0)
 - `pagesCount`: `number` - number of pages available
 - `isFirstPage`: `boolean` - true if it's the first page of the data
-- `isLastPage`: `boolean` - true if it's the first page of the data
+- `isLastPage`: `boolean` - true if it's the last page of the data
 - `toPrevPage`: `undefined | (() => void)` - a function that changes the slice to the previous page if possible, otherwise `undefined`
 - `toNextPage`: `undefined | (() => void)` - a function that changes the slice to the next page if possible, otherwise `undefined`
 

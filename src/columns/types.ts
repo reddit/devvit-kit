@@ -18,7 +18,7 @@ export type ColumnsProps = {
    *
    * - "column-fill": fill each column to its maximum (specified by `maxRows`) before filling the next.
    *
-   * - "row": fill each row to it's maximum (specified by `columnCount`) before filling the next.
+   * - "row": fill each row to its maximum (specified by `columnCount`) before filling the next.
    */
   order?: RenderingOrder;
   /**

@@ -47,7 +47,7 @@ Reddit has a number of open source projects that developers are invited to contr
 There's a [public issue board](https://github.com/reddit/devvit-kit/issues) that tracks feature requests and bugs.
 All feedback is welcome!
 
-If you'd like to contribute to this repo as developer, you can find detailed instructions
+If you'd like to contribute to this repo as a developer, you can find detailed instructions
 in the [contributing](contributing.md) file.
 
 ## Contributor license agreement

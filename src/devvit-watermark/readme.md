@@ -23,7 +23,7 @@ Add the line `import { DevvitWatermarkWrapper } from '@devvit/kit';` in the begi
 
 ### Step 3: Use the watermark in your app
 
-Wrap the `DevToolbarWrapper` around the top element of your root component, like this:
+Wrap the `DevvitWatermarkWrapper` around the top element of your root component, like this:
 
 ```typescript jsx
 return (
