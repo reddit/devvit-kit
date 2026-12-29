@@ -82,7 +82,7 @@ Specifies the logic of item distribution.
 
 - `"column"`: items are split evenly between all columns.
 - `"column-fill"`: fill each column to its maximum (specified by `maxRows`) before filling the next.
-- `"row"`: fill each row to it's maximum (specified by `columnCount`) before filling the next.
+- `"row"`: fill each row to its maximum (specified by `columnCount`) before filling the next.
 
 #### Examples of 7 items ordered in 3 columns with 4 rows limit
 
